@@ -5,7 +5,7 @@
     "packages/**",
     "projects/**"
   ],
-  "packageManager": "yarn@4.17.0",
+  "packageManager": "yarn@4.19.0",
   "scripts": {
     "clean": "rescript clean",
     "build": "rescript",
@@ -24,10 +24,10 @@
   },
   "devDependencies": {
     "jest": "^27.3.1",
-    "rescript": "^12.3.0"
+    "rescript": "^12.3.1"
   },
   "dependencies": {
     "jest": "^27.5.1",
-    "rescript": "^12.3.0"
+    "rescript": "^12.3.1"
   }
 }
