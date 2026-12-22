@@ -45,7 +45,9 @@ This is a ReScript monorepo using Yarn v4 workspaces. Follow these guidelines wh
 ## Code Style
 - ReScript v12, ES modules, in‑source `.res.mjs`
 - camelCase for functions/vars; PascalCase for modules/types/constructors
-- Prefer pattern matching over if/else
+- Prefer native ReScript constructs (exhaustive `switch` / pattern matching over `if`/`else`) when there is no performance hit
+- Prefer functional style over imperative (`let rec` tail recursion, higher-order functions, immutable data) over loops and `ref`s when performance and readability are preserved; verify compiled `.res.mjs` and benchmarks when optimizing hot paths
+- When an imperative loop is needed, prefer `for` loops over `while` loops if cleaner and easier to read without a performance hit
 - Use `Option`/`Result`; avoid exceptions
 - One `expect` per test; use tuple expects for multi-value assertions
 - Keep imports minimal; avoid unused opens
