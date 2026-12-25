@@ -8,6 +8,14 @@
     }
   ],
   "dependencies": [
+    "@dsiu/rescript-bag",
+    "@dsiu/rescript-graphology",
+    "@dsiu/rescript-stdlib-fp",
+    "@jmagaram/rescript-extras",
+    "@jmagaram/rescript-seq",
+    "rescript-bastet",
+    "rescript-relude",
+    "rescript-relude-parse",
     "advent-of-code",
     "rescript-snippets"
   ],
